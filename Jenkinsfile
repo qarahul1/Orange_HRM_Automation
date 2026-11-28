@@ -17,7 +17,7 @@ pipeline {
             steps {
                 git(
                     branch: 'master',
-                    url: 'https://github.com/qarahul1/Orange_HRM_Automation.git'
+                    url: 'https://github.com/qarahul1/Orange_HRM_Automation'
                 )
             }
         }
