@@ -54,7 +54,7 @@ pipeline {
                 alwaysLinkToLastBuild: true,
                 keepAll: true,
                 reportDir: 'reports',
-                reportFiles: 'ExtentReport.html',
+                reportFiles: '*.html',
                 reportName: 'OrangeHRM Extent Report'
             ])
 
