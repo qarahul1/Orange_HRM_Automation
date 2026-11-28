@@ -26,7 +26,7 @@ pipeline {
             steps {
                 // Headless mode mein test run karo
                 // Ensure karo config.properties mein headless=true ho
-                sh 'mvn clean test'
+                bat 'mvn clean test'
             }
         }
     }
